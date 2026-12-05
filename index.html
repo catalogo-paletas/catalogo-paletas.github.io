@@ -2,34 +2,37 @@
 <html lang="es"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#FFFFFF">
-<title>Catálogo de paletas de pádel</title>
-<meta name="description" content="Catálogo de paletas de pádel. Stock y precios actualizados. Pedidos por WhatsApp.">
-<meta property="og:title" content="Catálogo de paletas de pádel">
-<meta property="og:description" content="Stock y precios actualizados al 05/12/2026. Pedidos por WhatsApp.">
+<meta name="theme-color" content="#09142E">
+<title>Catálogo de paletas de padel</title>
+<meta name="description" content="Paletas de padel de todas las marcas. Stock y precios al día. Pedís por WhatsApp.">
+<meta property="og:title" content="Catálogo de paletas de padel">
+<meta property="og:description" content="Stock y precios al 05/12/2026. Pedís por WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catalogo-paletas.github.io/">
 <meta property="og:image" content="https://catalogo-paletas.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Paletas de pádel: stock y precios al día">
+<meta property="og:image:alt" content="Paletas de padel: stock y precios al día">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://catalogo-paletas.github.io/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* Tema claro y neutro (sin marca). Para sumar la marca nueva alcanza con cambiar --accent. */
+  /* Colores de Folclore sobre fondo blanco: navy en encabezado y textos, celeste y amarillo en detalles. */
   :root {
-    --bg:        #F4F5F7;
+    --bg:        #F4F7FA;
     --surface:   #FFFFFF;
-    --ink:       #0F172A;
-    --ink-2:     #334155;
+    --ink:       #09142E;
+    --ink-2:     #2E3A55;
     --muted:     #5B6678;
     --line:      #E2E6EC;
     --line-2:    #CBD2DC;
-    --accent:    #1D4ED8;
-    --accent-soft: #E8EEFC;
+    --accent:    #09142E;
+    --accent-soft: #DDF1FB;
+    --navy:      #09142E;
+    --celeste:   #6CC4EE;
+    --amarillo:  #F6B40E;
     --wa:        #25D366;
     --wa-ink:    #06301C;
   }
@@ -38,47 +41,48 @@
   html, body { margin: 0; padding: 0; }
   body {
     background: var(--bg); color: var(--ink);
-    font-family: 'Sora', system-ui, sans-serif; font-size: 15px; line-height: 1.5;
+    font-family: 'Montserrat', system-ui, sans-serif; font-size: 15px; line-height: 1.5;
     -webkit-font-smoothing: antialiased; min-height: 100vh;
   }
-  ::selection { background: var(--accent); color: #fff; }
+  ::selection { background: var(--amarillo); color: var(--navy); }
   a { color: inherit; text-decoration: none; }
   button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
   .mono-num { font-variant-numeric: tabular-nums; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+  header.site :focus-visible { outline-color: var(--amarillo); }
 
   /* HEADER */
-  header.site { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
+  header.site { background: var(--navy); border-bottom: 3px solid var(--amarillo); position: sticky; top: 0; z-index: 50; }
   .header-inner { max-width: 1400px; margin: 0 auto; padding: 14px 24px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; }
   .logo-lockup { display: flex; align-items: center; min-width: 0; }
   .lockup-text { line-height: 1.1; }
-  .lockup-text .b2b { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.03em; color: var(--ink); text-transform: uppercase; }
-  .lockup-text .sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .lockup-text .b2b { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 18px; letter-spacing: 0.01em; color: #fff; text-transform: uppercase; }
+  .lockup-text .sub { font-size: 12px; color: var(--celeste); margin-top: 3px; }
 
-  .search { display: flex; align-items: center; background: var(--bg); border: 1px solid var(--line-2); border-radius: 999px; padding: 0 18px 0 16px; height: 46px; transition: border-color .15s, background .15s; }
-  .search:focus-within { border-color: var(--accent); background: var(--surface); }
+  .search { display: flex; align-items: center; background: #fff; border: 1px solid transparent; border-radius: 999px; padding: 0 18px 0 16px; height: 46px; transition: border-color .15s, background .15s; }
+  .search:focus-within { border-color: var(--celeste); box-shadow: 0 0 0 3px rgba(108, 196, 238, 0.35); }
   .search svg { flex: none; color: var(--muted); }
   .search input { flex: 1; min-width: 0; background: none; border: none; outline: none; color: var(--ink); font-family: inherit; font-size: 15px; padding: 0 12px; }
   .search input::placeholder { color: var(--muted); }
 
   .h-right { display: flex; align-items: center; gap: 16px; }
-  .wa-cta { display: inline-flex; align-items: center; gap: 10px; background: var(--wa); color: var(--wa-ink); padding: 0 20px; height: 46px; border-radius: 999px; font-weight: 700; font-size: 14px; transition: filter .15s, transform .08s; }
+  .wa-cta { display: inline-flex; align-items: center; gap: 10px; background: var(--amarillo); color: var(--navy); padding: 0 20px; height: 46px; border-radius: 999px; font-weight: 700; font-size: 14px; transition: filter .15s, transform .08s; }
   .wa-cta:hover { filter: brightness(0.95); }
   .wa-cta:active { transform: scale(0.98); }
-  .phone-pill { color: var(--ink-2); line-height: 1.25; text-align: right; }
-  .phone-pill .lbl { font-size: 12px; color: var(--muted); display: block; }
-  .phone-pill .num { font-weight: 700; font-size: 15px; color: var(--ink); }
+  .phone-pill { color: #fff; line-height: 1.25; text-align: right; }
+  .phone-pill .lbl { font-size: 12px; color: var(--celeste); display: block; }
+  .phone-pill .num { font-weight: 700; font-size: 15px; color: #fff; }
 
   /* HERO */
   .hero { background: var(--surface); border-bottom: 1px solid var(--line); }
   .hero-inner { max-width: 1400px; margin: 0 auto; padding: 36px 24px 30px; display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end; }
   .updated { display: inline-block; font-size: 13px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 5px 12px; margin-bottom: 14px; }
-  h1.title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 64px; line-height: 0.95; text-transform: uppercase; margin: 0; color: var(--ink); }
-  h1.title .accent { color: var(--accent); }
+  h1.title { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 50px; line-height: 1.08; text-transform: uppercase; margin: 0; color: var(--ink); }
+  h1.title .accent { white-space: nowrap; padding: 0 0.1em; background: linear-gradient(transparent 56%, var(--amarillo) 56%, var(--amarillo) 92%, transparent 92%); }
   .hero-sub { color: var(--ink-2); margin: 14px 0 0; max-width: 560px; font-size: 16px; line-height: 1.55; }
   .stats { display: grid; grid-template-columns: repeat(3, auto); gap: 32px; align-items: end; }
   .stat { text-align: right; }
-  .stat .n { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: var(--ink); }
+  .stat .n { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 32px; line-height: 1; color: var(--ink); }
   .stat .n .u { font-size: 22px; color: var(--muted); margin-left: 2px; }
   .stat .l { font-size: 13px; color: var(--muted); margin-top: 4px; }
 
@@ -109,7 +113,7 @@
   .pill .ind.camino { background: #0D9488; }
 
   .search-inline { margin-left: auto; display: flex; align-items: center; background: var(--surface); border: 1px solid var(--line-2); border-radius: 999px; padding: 0 14px; height: 40px; width: 300px; max-width: 100%; }
-  .search-inline:focus-within { border-color: var(--accent); }
+  .search-inline:focus-within { border-color: var(--navy); }
   .search-inline svg { flex: none; color: var(--muted); }
   .search-inline input { flex: 1; min-width: 0; background: none; border: none; outline: none; color: var(--ink); font-family: inherit; font-size: 14px; padding: 0 10px; }
   .search-inline input::placeholder { color: var(--muted); }
@@ -141,12 +145,12 @@
   .year-mark { display: none; }
 
   .card-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; border-top: 1px solid var(--line); }
-  .pname { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; line-height: 1.15; text-transform: uppercase; letter-spacing: 0.01em; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 66px; }
-  .pname .athlete { color: var(--accent); font-weight: 600; }
+  .pname { font-weight: 700; font-size: 15px; line-height: 1.25; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 57px; }
+  .pname .athlete { color: var(--ink-2); font-weight: 600; }
   .price-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin-top: auto; }
   .price-block .lbl { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
-  .price-block .val { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: var(--ink); }
-  .price-block .val .cur { font-size: 20px; margin-right: 3px; }
+  .price-block .val { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 24px; line-height: 1; color: var(--ink); }
+  .price-block .val .cur { font-size: 16px; margin-right: 3px; }
   .price-note { text-align: right; font-size: 12px; color: var(--muted); line-height: 1.3; max-width: 110px; }
   .card-actions { padding: 0 16px 16px; }
   .btn-wa { width: 100%; background: var(--wa); color: var(--wa-ink); height: 44px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 14px; transition: filter .15s, transform .08s; }
@@ -154,7 +158,7 @@
   .btn-wa:active { transform: scale(0.98); }
 
   .empty { grid-column: 1 / -1; text-align: center; padding: 70px 20px; background: var(--surface); border: 1px dashed var(--line-2); border-radius: 14px; color: var(--ink-2); }
-  .empty .big { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; color: var(--ink); margin-bottom: 8px; text-transform: uppercase; }
+  .empty .big { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 21px; color: var(--ink); margin-bottom: 8px; text-transform: uppercase; }
 
   /* Filtros fijos al bajar (solo en pantallas grandes) */
   .toolbar-wrap { background: var(--bg); }
@@ -179,7 +183,7 @@
   .btn-add { width: 100%; height: 40px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); font-weight: 600; font-size: 14px; transition: border-color .15s; }
   .btn-add:hover { border-color: var(--ink); }
   .in-cart { display: flex; align-items: center; justify-content: space-between; gap: 6px; height: 40px; padding: 0 4px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 13px; }
-  .in-cart button { width: 36px; height: 32px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line-2); color: var(--ink); font-size: 18px; line-height: 1; flex: none; }
+  .in-cart button { width: 36px; height: 32px; border-radius: 8px; background: var(--surface); border: 1px solid var(--celeste); color: var(--ink); font-size: 18px; line-height: 1; flex: none; }
   .in-cart.small { width: 112px; }
   .in-cart.small span { color: var(--ink); font-size: 15px; }
 
@@ -204,8 +208,8 @@
   dialog { border: none; border-radius: 16px; padding: 0; width: min(520px, calc(100vw - 24px)); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(15, 23, 42, 0.5); }
   dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
   .dlg-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 16px 18px 12px; position: sticky; top: 0; z-index: 3; background: var(--surface); }
-  .dlg-head h2 { margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; line-height: 1.1; text-transform: uppercase; }
-  .dlg-head h2 .athlete { color: var(--accent); font-weight: 600; }
+  .dlg-head h2 { margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 18px; line-height: 1.2; text-transform: uppercase; }
+  .dlg-head h2 .athlete { color: var(--ink-2); }
   .dlg-close { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line-2); font-size: 20px; line-height: 1; flex: none; }
   .dlg-body { padding: 0 18px 18px; display: flex; flex-direction: column; gap: 14px; }
   .dlg-body .card-actions { padding: 0; }
@@ -219,7 +223,7 @@
   .ci-price { color: var(--muted); font-size: 13px; }
   .cart-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
   .cart-foot .lbl { font-size: 13px; color: var(--muted); }
-  .cart-total { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; line-height: 1; }
+  .cart-total { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 24px; line-height: 1; }
   .link-btn { color: var(--muted); text-decoration: underline; font-size: 13px; align-self: flex-start; }
 
   /* Precio de referencia y ahorro */
@@ -230,18 +234,18 @@
   /* Franja de mas vendidas */
   .top { background: var(--surface); border-bottom: 1px solid var(--line); }
   .top-inner { max-width: 1400px; margin: 0 auto; padding: 20px 24px 22px; }
-  .top-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; line-height: 1; text-transform: uppercase; margin: 0 0 14px; }
-  .top-title span { font-family: 'Sora', system-ui, sans-serif; font-weight: 500; font-size: 13px; color: var(--muted); text-transform: none; margin-left: 8px; }
+  .top-title { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 20px; line-height: 1; text-transform: uppercase; margin: 0 0 14px; }
+  .top-title span { font-family: 'Montserrat', system-ui, sans-serif; font-weight: 500; font-size: 13px; color: var(--muted); text-transform: none; margin-left: 8px; }
   .top-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 12px; overflow-x: auto; scrollbar-width: thin; padding-bottom: 4px; }
   .top-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; padding: 10px 12px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); transition: border-color .15s; }
   .top-card:hover { border-color: var(--ink); }
-  .top-n { position: absolute; top: 8px; left: 8px; z-index: 2; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .top-n { position: absolute; top: 8px; left: 8px; z-index: 2; width: 24px; height: 24px; border-radius: 50%; background: var(--amarillo); color: var(--navy); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
   .top-img { display: block; position: relative; width: 100%; aspect-ratio: 4 / 3; }
   .top-img img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .top-img .noimg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--muted); background: var(--bg); border-radius: 8px; }
-  .top-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; line-height: 1.15; text-transform: uppercase; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 55px; }
+  .top-name { font-weight: 700; font-size: 13px; line-height: 1.25; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 49px; }
   .top-ref { font-size: 11px; color: var(--muted); white-space: nowrap; }
-  .top-price { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; line-height: 1; color: var(--ink); margin-top: auto; }
+  .top-price { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 17px; line-height: 1; color: var(--ink); margin-top: auto; }
 
   /* Acceso a lo que se trae por encargo y cartel de envio */
   .encargo { max-width: 760px; margin: 0 auto 56px; padding: 22px 20px; text-align: center; background: var(--surface); border: 1px dashed var(--line-2); border-radius: 14px; color: var(--ink-2); }
@@ -263,14 +267,14 @@
     .phone-pill { display: none; }
     .hero-inner { grid-template-columns: 1fr; gap: 24px; }
     .trust { grid-template-columns: repeat(2, 1fr); }
-    h1.title { font-size: 52px; }
+    h1.title { font-size: 42px; }
     .stats { grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .stat { text-align: left; }
-    .stat .n { font-size: 30px; }
+    .stat .n { font-size: 25px; }
   }
   @media (max-width: 640px) {
     .header-inner { padding: 12px 14px; }
-    .lockup-text .b2b { font-size: 20px; }
+    .lockup-text .b2b { font-size: 15px; }
     .wa-cta { height: 42px; padding: 0 16px; }
     .hero-inner { padding: 24px 14px 22px; }
     .trust { padding: 14px 14px 16px; gap: 14px 12px; }
@@ -278,9 +282,9 @@
     .trust svg { width: 32px; height: 32px; padding: 7px; border-radius: 8px; }
     .trust strong { font-size: 13px; }
     .trust span { font-size: 12px; }
-    h1.title { font-size: 42px; }
+    h1.title { font-size: 33px; }
     .top-inner { padding: 16px 14px 18px; }
-    .top-title { font-size: 22px; }
+    .top-title { font-size: 17px; }
     .top-row { grid-auto-columns: 138px; gap: 10px; margin: 0 -14px; padding: 0 14px 4px; scrollbar-width: none; }
     .top-row::-webkit-scrollbar { display: none; }
     .save { font-size: 11px; padding: 1px 5px; }
@@ -296,12 +300,15 @@
     .summary { padding: 0 14px; }
     .grid { padding: 14px 14px 40px; gap: 10px; grid-template-columns: repeat(2, 1fr); }
     .card-body { padding: 10px 11px; gap: 10px; }
-    .pname { font-size: 16px; min-height: 56px; }
-    .price-block .val { font-size: 25px; }
-    .price-block .val .cur { font-size: 16px; }
+    .pname { font-size: 13px; min-height: 49px; }
+    .price-block .val { font-size: 19px; }
+    .price-block .val .cur { font-size: 13px; }
     .price-note { display: none; }
     .card-actions { padding: 0 11px 11px; }
     .btn-wa { font-size: 13px; height: 42px; gap: 6px; }
+    /* En la ficha de celular el boton va sin icono para que el texto entre en una linea */
+    .card .btn-wa { font-size: 11.5px; letter-spacing: -0.02em; white-space: nowrap; }
+    .card .btn-wa svg { display: none; }
     .btn-add { font-size: 13px; }
     .in-cart { font-size: 12px; }
     .avail { font-size: 12px; }
@@ -322,13 +329,13 @@
     <a href="#" class="logo-lockup" aria-label="Catálogo de paletas">
       <div class="lockup-text">
         <div class="b2b">Catálogo de paletas</div>
-        <div class="sub">Pádel · stock y precios al día</div>
+        <div class="sub">Padel · stock y precios al día</div>
       </div>
     </a>
 
     <label class="search" aria-label="Buscar producto">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>
-      <input id="search" type="search" placeholder="Buscar paleta, marca o jugador (Tapia, Galán…)">
+      <input id="search" type="search" placeholder="Buscá paleta, marca o jugador (Tapia, Galán…)">
     </label>
 
     <div class="h-right">
@@ -349,7 +356,7 @@
     <div>
       <div class="updated">Stock y precios al 05/12/2026</div><div class="promo" id="promo" hidden></div>
       <h1 class="title">Paletas <span class="accent">de padel</span></h1>
-      <p class="hero-sub">Precios finales en pesos, con gestión y entrega incluidas. Pedí por WhatsApp y te respondemos en el día.</p>
+      <p class="hero-sub">El precio que ves es el final, en pesos, con gestión y entrega incluidas. Elegís, nos escribís por WhatsApp y te contestamos en el día.</p>
     </div>
     <div class="stats">
       <div class="stat"><div class="n mono-num" id="s-total">0</div><div class="l">Productos</div></div>
@@ -403,7 +410,7 @@
 
     <div class="search-inline">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>
-      <input id="search-inline" type="search" placeholder="Filtrar por nombre, marca, jugador…" aria-label="Filtrar productos">
+      <input id="search-inline" type="search" placeholder="Filtrá por nombre, marca, jugador…" aria-label="Filtrar productos">
     </div>
   </div>
 </div>
@@ -427,7 +434,7 @@
 <div class="grid" id="grid"></div>
 <div class="more" id="more" hidden><button id="more-btn">Ver más</button></div>
 <div class="encargo" id="encargo" hidden>
-  <p>¿No está la que buscás? También traemos <strong id="encargo-n"></strong> por encargo.</p>
+  <p>No está la que buscás? También traemos <strong id="encargo-n"></strong> por encargo.</p>
   <button id="encargo-btn">Ver paletas por encargo</button>
 </div>
 
@@ -470,11 +477,11 @@
 <footer>
   <div class="foot-inner">
     <p>
-      <strong>Catálogo de paletas de pádel</strong><br>
+      <strong>Catálogo de paletas de padel</strong><br>
       Precios en pesos argentinos, con gestión y entrega incluidas. Actualizados al 05/12/2026; pueden variar sin previo aviso.<br>
       Consultas por WhatsApp · <strong>+54 9 11 6853-9779</strong>
     </p>
-    <p class="ref-note" id="ref-note" hidden>El precio «en tiendas» es el precio de lista publicado por tiendas de pádel de Argentina, relevado el 20/11/2026.</p>
+    <p class="ref-note" id="ref-note" hidden>El precio «en tiendas» es el precio de lista publicado por tiendas de padel de Argentina, relevado el 20/11/2026.</p>
   </div>
 </footer>
 
@@ -538,7 +545,7 @@ function highlightAthlete(name) {
 function chipHTML(p) {
   const chip = (cls, txt) => '<span class="stock-chip ' + cls + '"><span class="ind"></span>' + escapeHTML(txt) + '</span>';
   if (p.s === 1) return chip('s1', 'En stock');
-  if (p.s === 2) return chip('s2', p.u === 1 ? '¡Última unidad!' : (p.u ? 'Últimas ' + p.u + ' u.' : 'Últimas u.'));
+  if (p.s === 2) return chip('s2', p.u === 1 ? 'Última unidad' : (p.u ? 'Últimas ' + p.u + ' u.' : 'Últimas u.'));
   if (p.s === 3) return chip('camino', 'En camino');
   return chip('eta', 'Por encargo');
 }
@@ -563,8 +570,8 @@ function arrivalKey(p) {
 function waURL(msg) { return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg); }
 function waLink(p) {
   return waURL(p.s === 0
-    ? '¡Hola! Quiero encargar *' + p.n + '* ($ ' + money(p.total) + '). ¿Cuándo llegaría?'
-    : '¡Hola! Me interesa *' + p.n + '* ($ ' + money(p.total) + '). ¿Me das más info y disponibilidad?');
+    ? 'Hola! Quiero encargar *' + p.n + '* ($ ' + money(p.total) + '). Cuándo llegaría?'
+    : 'Hola! Me interesa *' + p.n + '* ($ ' + money(p.total) + '). Me pasás más info y disponibilidad?');
 }
 const WA_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.1-1.3c1.5.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>';
 
@@ -578,7 +585,7 @@ function cartMessage() {
   const items = cartItems();
   const lines = items.map(p => '• ' + cart[p.n] + ' × ' + p.n + ' — $ ' + money(p.total) + (cart[p.n] > 1 ? ' c/u' : '') + (p.s === 0 ? ' (por encargo)' : ''));
   const total = items.reduce((s, p) => s + p.total * cart[p.n], 0);
-  return '¡Hola! Quiero hacer este pedido:\n' + lines.join('\n') + '\n*Total: $ ' + money(total) + '*\n¿Me confirmás disponibilidad?';
+  return 'Hola! Quiero hacer este pedido:\n' + lines.join('\n') + '\n*Total: $ ' + money(total) + '*\nMe confirmás disponibilidad?';
 }
 function ctlHTML(p) {
   const q = cart[p.n] || 0;
@@ -739,7 +746,7 @@ function render() {
   state.shown = Math.min(BATCH, current.length);
   $('grid').innerHTML = current.length
     ? current.slice(0, state.shown).map(card).join('')
-    : '<div class="empty"><div class="big">Sin resultados</div><div>Probá con otra búsqueda o marca, o quitá los filtros.</div></div>';
+    : '<div class="empty"><div class="big">No apareció nada</div><div>Probá con otro nombre o marca, o sacá los filtros.</div></div>';
   const soloDisponibles = state.stock === 'avail' && !state.search.trim() && !marcaSinStock;
   $('count').innerHTML = marcaSinStock
     ? 'Hoy no hay ' + escapeHTML(state.brand) + ' en stock: te mostramos ' + (current.length === 1 ? 'el producto' : 'los <strong>' + current.length + '</strong> productos') + ' que traemos por encargo'
@@ -810,7 +817,7 @@ document.addEventListener('click', e => {
   if (d.copy !== undefined) {
     const label = t.querySelector('span');
     copyText(productURL(PRODUCTS[+d.copy]), t.closest('dialog') || document.body).then(
-      () => { label.textContent = '¡Link copiado!'; },
+      () => { label.textContent = 'Link copiado!'; },
       () => { label.textContent = 'No se pudo copiar'; }
     ).then(() => setTimeout(() => { label.textContent = 'Copiar link'; }, 2200));
     return;
@@ -851,7 +858,7 @@ setHeaderHeight();
 if ('ResizeObserver' in window) new ResizeObserver(setHeaderHeight).observe(document.querySelector('header.site'));
 else window.addEventListener('resize', setHeaderHeight);
 
-$('wa-header').href = waURL('¡Hola! Quiero hacer un pedido del catálogo de paletas. ¿Me ayudás?');
+$('wa-header').href = waURL('Hola! Quiero hacer un pedido del catálogo de paletas. Me ayudás?');
 
 if (ENVIO_GRATIS_DESDE > 0) {
   $('promo').textContent = 'Envío gratis llevando ' + ENVIO_GRATIS_DESDE + ' o más paletas';
