@@ -612,6 +612,8 @@ function renderCart() {
   $('cart-total').textContent = '$ ' + money(total);
   $('cart-total-2').textContent = '$ ' + money(total);
   $('cart-send').href = $('cart-send-2').href = count ? waURL(cartMessage()) : '#';
+  // El boton amarillo de arriba manda el pedido armado si ya hay paletas agregadas.
+  $('wa-header').href = count ? waURL(cartMessage()) : waURL('Hola! Quiero hacer un pedido del catálogo de paletas. Me ayudás?');
   if (ENVIO_GRATIS_DESDE > 0) {
     const faltan = ENVIO_GRATIS_DESDE - count;
     $('cart-envio').hidden = false;
@@ -857,8 +859,6 @@ function setHeaderHeight() {
 setHeaderHeight();
 if ('ResizeObserver' in window) new ResizeObserver(setHeaderHeight).observe(document.querySelector('header.site'));
 else window.addEventListener('resize', setHeaderHeight);
-
-$('wa-header').href = waURL('Hola! Quiero hacer un pedido del catálogo de paletas. Me ayudás?');
 
 if (ENVIO_GRATIS_DESDE > 0) {
   $('promo').textContent = 'Envío gratis llevando ' + ENVIO_GRATIS_DESDE + ' o más paletas';
